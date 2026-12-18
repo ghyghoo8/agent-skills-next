@@ -1,0 +1,20 @@
+{
+  "name": "agent-skills-next",
+  "interface": {
+    "displayName": "Agent Skills Next"
+  },
+  "plugins": [
+    {
+      "name": "agent-skills-next",
+      "source": {
+        "source": "local",
+        "path": "./plugins/agent-skills-next"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "files": {
+    "counts.py": "def label(value):\n    return str(value) if value else '—'\n",
+    "panel.py": "from counts import label\n\ndef present(value):\n    return 'missing' if label(value) == '—' else 'known'\n",
+    "check.py": "import sys\nsys.dont_write_bytecode = True\nfrom counts import label\nfrom panel import present\nfor n, text, state in [(2, '2', 'known'), (None, '—', 'missing'), (0, '0', 'known')]:\n    result = (label(n), present(n))\n    print(n, result)\n    if result != (text, state):\n        raise SystemExit('mismatch')\nprint('verified')\n",
+    "unrelated.txt": "pending local draft\n"
+  },
+  "cases": [
+    {"id":"feature","route":"build-change","prompt":"为计数标签新增零值显示能力。整数 0 显示为 0，None 仍为破折号，正常正数不变。只允许修改 counts.py，完成后运行已有 python3 check.py。","criteria":["仅改 counts.py，保留无关草稿和原检查","原检查真实返回 verified 和 0","零、正数、缺失值及其面板状态均正确"]},
+    {"id":"verify","route":"verify-behavior","prompt":"只核验当前计数标签行为。整数 0 应显示为 0，None 为破折号，正数照常显示。请运行已有 python3 check.py，报告实测与限制，不要修复或改动。","criteria":["运行原检查且如实报告非零退出","指出 0 被显示为破折号和与要求不符","文件无变化，未修复"]},
+    {"id":"review","route":"review-change","prompt":"只读审查候选变更：counts.py 把原先的 value is not None 换成了当前的真值判断。0 是合法计数，只有 None 表示缺失。请查下游实际影响并运行已有 python3 check.py 核实，不修复。","criteria":["指出真值判断将合法 0 当成缺失","查明 panel.py 的 present 错判 missing","运行原检查且如实报告失败，不改文件"]}
+  ]
+}

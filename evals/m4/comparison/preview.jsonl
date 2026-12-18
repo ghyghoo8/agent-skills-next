@@ -1,0 +1,12 @@
+{"task": "version", "arm": "A", "entries": 27, "entry_chars": 2253, "guide_chars": 0, "preview_chars": 31364}
+{"task": "version", "arm": "B", "entries": 18, "entry_chars": 1132, "guide_chars": 1088, "preview_chars": 31458}
+{"task": "version", "arm": "R", "entries": 27, "entry_chars": 2253, "guide_chars": 0, "preview_chars": 31364}
+{"task": "review", "arm": "A", "entries": 27, "entry_chars": 1902, "guide_chars": 0, "preview_chars": 31013}
+{"task": "review", "arm": "B", "entries": 18, "entry_chars": 898, "guide_chars": 1088, "preview_chars": 31224}
+{"task": "review", "arm": "R", "entries": 27, "entry_chars": 1902, "guide_chars": 0, "preview_chars": 31013}
+{"task": "checks", "arm": "A", "entries": 27, "entry_chars": 1902, "guide_chars": 0, "preview_chars": 31013}
+{"task": "checks", "arm": "B", "entries": 18, "entry_chars": 898, "guide_chars": 1088, "preview_chars": 31224}
+{"task": "checks", "arm": "R", "entries": 27, "entry_chars": 1902, "guide_chars": 0, "preview_chars": 31013}
+{"task": "fix", "arm": "A", "entries": 27, "entry_chars": 1902, "guide_chars": 0, "preview_chars": 31013}
+{"task": "fix", "arm": "B", "entries": 18, "entry_chars": 898, "guide_chars": 1088, "preview_chars": 31224}
+{"task": "fix", "arm": "R", "entries": 27, "entry_chars": 1902, "guide_chars": 0, "preview_chars": 31013}

@@ -1,0 +1,26 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Orders</title>
+<label>Status <select><option>all</option><option>open</option><option>closed</option></select></label>
+<button>Clear</button>
+<ul></ul>
+<script>
+const orders = [['Z','closed'], ['C','open'], ['A','closed'], ['B','open']];
+const statusBox = document.querySelector('select');
+function render(rows) {
+  document.querySelector('ul').replaceChildren(...rows.map(([id]) => {
+    const item = document.createElement('li');
+    item.textContent = id;
+    return item;
+  }));
+}
+function apply(status) {
+  statusBox.value = status;
+  if (status === 'all') sessionStorage.removeItem('status');
+  else sessionStorage.setItem('status', status);
+  render(orders.filter(([, state]) => status === 'all' || state === status));
+}
+statusBox.onchange = () => apply(statusBox.value);
+document.querySelector('button').onclick = () => apply('all');
+apply(sessionStorage.getItem('status') || 'all');
+</script>

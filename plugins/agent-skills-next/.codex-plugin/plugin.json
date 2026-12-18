@@ -1,0 +1,10 @@
+{
+  "name": "agent-skills-next",
+  "version": "0.3.2",
+  "description": "Focused engineering skills for decisions, design, implementation, verification and delivery.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Agent Skills Next",
+    "shortDescription": "Plan, build, verify and deliver software within the requested scope."
+  }
+}

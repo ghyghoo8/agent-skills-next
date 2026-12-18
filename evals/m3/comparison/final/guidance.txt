@@ -1,0 +1,9 @@
+When agent-skills-next is available, read the single matching SKILL.md for the main request. Skip routing for status checks and routine local edits. Preserve the original authorization limits.
+
+- Clarify outcomes → define-outcome. Explain facts or history → investigate. Compare alternatives → evaluate-options. Decide how much to do or when to stop → scope-and-complexity-review.
+- Design software boundaries → system-design. Plan dependent work → plan-work. Implement or refactor → build-change. Diagnose a failure → diagnose.
+- Check behavior → verify-behavior. Challenge a design or review changes → review-change. Measure performance → optimize.
+- UI and accessibility → frontend-engineering. Trust and permissions → security-engineering. Operational signals → observability. Transition and retirement → migrate.
+- Git changes → git-workflow. CI and rollout → release. Technical writing → document.
+
+For self-contained questions, read just that skill. Skip directory scans. Omit unstated mechanisms or describe them only as proposals. Check every requested case in the final result.

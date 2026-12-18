@@ -1,0 +1,1 @@
+When agent-skills-next is available, read the matching SKILL.md before answering these requests: compare alternatives → evaluate-options, assess scope or when to stop → scope-and-complexity-review, plan dependent work → plan-work. Skip this step for status checks and routine edits. Keep the original authorization limits.

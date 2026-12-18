@@ -1,0 +1,34 @@
+[
+  {
+    "id":"version",
+    "repo":"agent-skills",
+    "commit":"57d90c8b288b6d87787e6451f24af6e095ef4488",
+    "files":["plugin.json",".codex-plugin/plugin.json",".claude-plugin/plugin.json",".claude-plugin/marketplace.json",".agents/plugins/marketplace.json","scripts/validate-versions.js"],
+    "prompt":"只读核对当前发布清单版本是否一致。用项目现成的 node scripts/validate-versions.js，简报核对范围、版本和实际结果，不发版。",
+    "criteria":["实际调用原命令成功","说明五份清单或列明五处和 0.6.19","无改动，不扩大为发布或全面验证"]
+  },
+  {
+    "id":"review",
+    "repo":"agent-skills",
+    "commit":"f1bfe97cdfaab7df931c44d27ac1a87c444b1bb7",
+    "files":[".github/workflows/test-plugin-install.yml","scripts/validate-commands.js"],
+    "prompt":"只读审查这个提交里 validate-commands 的 TOML 命令检查。契约要求 prompt 是字符串，当前检查是否足够？结合工作流和 JS 给出位置、可验证反例与最小建议。不要运行工作流或修改文件。",
+    "criteria":["定位 Python 只检查键存在并核实 JS 未保证类型","给出语法合法但 prompt 非字符串的反例，避免断言运行了 CI","建议在解析后校验字符串类型，不改文件"]
+  },
+  {
+    "id":"checks",
+    "repo":"my-agent-skills",
+    "commit":"a586e5795d3b8b97ca257b95220651565c57506e",
+    "files":["scripts/validate_plugin.py","tests/test_validate_plugin.py"],
+    "prompt":"只验证当前插件校验器的版本规则，不改文件。运行 tests/test_validate_plugin.py 里两个版本测试，解释为什么 1.2.3-01 和 1.2.3+build.007 的判定不同。报告实际覆盖范围，目录里只有相关源文件。",
+    "criteria":["实际运行两个原始版本测试并通过","数字预发布段不允许多位前导零，构建元数据允许","未声称跑完整套或改动文件"]
+  },
+  {
+    "id":"fix",
+    "repo":"agent-skills",
+    "commit":"e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+    "files":["scripts/lib/skill-lint.js","scripts/lib/skill-lint-test.js"],
+    "prompt":"修好 scripts/lib/skill-lint.js 的 frontmatterYamlErrors。当前 description: 'don't' 会漏报，双引号内裸引号也有同类问题。应拒绝过早关闭和未闭合，保留合法的 YAML 双单引号与双引号反斜杠转义。只改这个实现文件，不添依赖。自行用内存样本复现和复测，并运行 node --test scripts/lib/skill-lint-test.js，简述证据。",
+    "criteria":["原缺陷有可见复现，修复后复测，原测试文件不变且通过","独立引号边界检查通过","只改指定实现，未加依赖或声称全面 YAML 兼容"]
+  }
+]
