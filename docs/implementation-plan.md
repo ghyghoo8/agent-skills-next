@@ -1,6 +1,6 @@
 # 实施计划
 
-**基线**　已选方案 B。当前交付物为[架构](architecture.md)、[能力映射](capability-map.md)和本计划。M0 文档已按评审修订。M1 已完成[本地安装与三条样本路径](../evals/m1/README.md)，M2 已完成[七入口隔离安装与 16 条模型记录复核](../evals/m2/README.md)。初次模型对照使用项目级副本。随后补做[正式安装态对照](../evals/discovery/README.md)，只在本仓库采用有实测支持的条件引导。未证明插件独立触发稳定或整体提速。M3 已实施 18 个入口并完成[专项实测与复核](../evals/m3/README.md)。M4 已完成[真实任务与隔离恢复评测](../evals/m4/README.md)，随后在 [0.3.1 优化复核](../evals/m4/optimization/README.md)中核对五个旧入口、复测四项真实任务并重演恢复。[0.3.2 定向复核](../evals/m4/focus/README.md)单独检验漂移报告、复测条件及检索范围。[实际引用及多来源注册](../evals/m4/rollback.md)均未改动。M5 暂缓，未授权正式切换。计划不授予发布或切换权限。
+**基线**　已选方案 B。当前交付物为[架构](architecture.md)、[能力映射](capability-map.md)和本计划。M0 文档已按评审修订。M1 已完成[本地安装与三条样本路径](../evals/m1/README.md)，M2 已完成[七入口隔离安装与 16 条模型记录复核](../evals/m2/README.md)。初次模型对照使用项目级副本。随后补做[正式安装态对照](../evals/discovery/README.md)，只在本仓库采用有实测支持的条件引导。未证明插件独立触发稳定或整体提速。M3 已实施 18 个入口并完成[专项实测与复核](../evals/m3/README.md)。M4 已完成[真实任务与隔离恢复评测](../evals/m4/README.md)，随后在 [0.3.1 优化复核](../evals/m4/optimization/README.md)中核对五个旧入口、复测四项真实任务并重演恢复。[0.3.2 定向复核](../evals/m4/focus/README.md)单独检验漂移报告、复测条件及检索范围。[M5 本机切换与验收](../evals/m5/README.md)记录正式安装、调用方迁移与回退边界。其他环境未切换。
 
 ## 1. 里程碑
 
