@@ -1,6 +1,6 @@
 # Agent Skills Next
 
-独立的 Codex 工程技能插件。`0.3.2` 共有 18 个入口，按交付结果选择。默认读取一个相关入口，直接处理查进度和简单改动。已在本机 Codex 完成从 [my-agent-skills](https://github.com/ghyghoo8/my-agent-skills) 的切换，见 [M5 验收记录](evals/m5/README.md)。
+独立的 Codex 工程技能插件。`0.3.3` 共有 18 个入口，按交付结果选择。默认读取一个相关入口，直接处理查进度和简单改动。0.3.2 已在本机 Codex 完成从 [my-agent-skills](https://github.com/ghyghoo8/my-agent-skills) 的切换，见 [M5 验收记录](evals/m5/README.md)。
 
 | 工作 | 入口 |
 |---|---|
@@ -32,6 +32,8 @@ python3 -B evals/m1/discovery.py
 python3 -B evals/discovery/preview.py
 python3 -B evals/m3/paths.py
 ```
+
+[交付停滞与接续](evals/delivery.md)提供人工复核用例，覆盖授权、回件和重复评审。
 
 [M4 定向复核](evals/m4/focus/README.md)覆盖文档漂移、性能判断与无关检索。先核对交付和权限，再看有无重复操作。Token 用量仅作参考。此前结果见[五个旧入口验证](evals/m4/optimization/README.md)和 [M4 基线](evals/m4/README.md)。
 
